@@ -40,28 +40,28 @@
 ### Build & Run
 ```bash
 git clone https://github.com/DiasDias106/Warehouse_Management_System.git
-cd Warehouse_Management_System/Warehous_management_project/gestao_armagem_trabalho
+cd Warehouse_Management_System/Warehouse_management_project/warehouse_manager
 gcc main.c -o warehouse
 ./warehouse        # on Windows: warehouse.exe
 ```
 
-> Run the executable from inside `gestao_armagem_trabalho/` so it can read and write `clientes.txt`, `produtos.txt` and `vendas.txt`.
+> Run the executable from inside `warehouse_manager/` so it can read and write `clients.txt`, `products.txt` and `sales.txt`.
 
 ## 📁 Project Structure
 
 ```
-Warehous_management_project/gestao_armagem_trabalho/
+Warehouse_management_project/warehouse_manager/
 ├── main.c          # Menus and all CRUD logic (~950 lines)
-├── clientes.txt    # Client records
-├── produtos.txt    # Product records (Name / ID / Quantity)
-└── vendas.txt      # Sales records
+├── clients.txt     # Client records
+├── products.txt    # Product records (Name / ID / Quantity)
+└── sales.txt       # Sales records
 ```
 
-### Data format example (`produtos.txt`)
+### Data format example (`products.txt`)
 ```
-Nome: pastilhas_de_c4
+Name: c4_charges
 ID: 1
-Quantidade: 30
+Quantity: 30
 ```
 
 ## 🧠 Concepts Practised
